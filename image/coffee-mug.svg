@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Coffee mug icon">
+  <defs>
+    <linearGradient id="coffee" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8b5e3c"/>
+      <stop offset="100%" stop-color="#5a3a23"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 9c-2 4-1 8 2 11" fill="none" stroke="#c9c9c9" stroke-linecap="round" stroke-width="2"/>
+  <path d="M33 8c-2 4-1 8 2 11" fill="none" stroke="#c9c9c9" stroke-linecap="round" stroke-width="2"/>
+  <rect x="18" y="18" width="28" height="30" rx="5" fill="#f7f1ea" stroke="#3b2a1f" stroke-width="2"/>
+  <path d="M22 24h20v14c0 3.3-2.7 6-6 6h-8c-3.3 0-6-2.7-6-6V24Z" fill="url(#coffee)"/>
+  <path d="M46 24h5c4.4 0 8 3.6 8 8s-3.6 8-8 8h-5" fill="none" stroke="#3b2a1f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M13 52h38" stroke="#3b2a1f" stroke-width="3" stroke-linecap="round"/>
+</svg>
