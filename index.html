@@ -1,11 +1,15 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coffee</title>
+    <meta name="description" content="Freshly brewed specialty coffee with cozy atmosphere, handcrafted drinks, and easy table reservations.">
+    <meta property="og:title" content="Coffee - Fresh Coffee in the Morning">
+    <meta property="og:description" content="Discover our menu, customer reviews, and reserve your table online.">
+    <meta property="og:type" content="website">
 
     <!-- SWIPER -->
     <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
@@ -22,7 +26,7 @@
 
     <!-- HEADER -->
     <header class="header">
-        <div id="menu-btn" class="fas fa-bars"></div>
+        <button id="menu-btn" class="fas fa-bars" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
 
         <a href="#" class="logo">coffee <i class="fas fa-mug-hot"></i></a>
 
@@ -46,24 +50,24 @@
             </div>
 
             <div class="image">
-                <img src="image/home-img-1.png" class="main-home-image" alt="">
+                <img src="image/home-img-1.png" class="main-home-image" alt="Freshly brewed coffee cup with latte art">
             </div>
         </div>
 
         <div class="image-slider">
-            <img src="image/home-img-1.png" alt="">
-            <img src="image/home-img-2.png" alt="">
-            <img src="image/home-img-3.png" alt="">
+            <img src="image/home-img-1.png" alt="Coffee product image 1" loading="lazy">
+            <img src="image/home-img-2.png" alt="Coffee product image 2" loading="lazy">
+            <img src="image/home-img-3.png" alt="Coffee product image 3" loading="lazy">
         </div>
     </section>
 
     <!-- ABOUT -->
     <section class="about" id="about">
-        <h1 class="heading">about us <span>why choose us</span></h1>
+        <h2 class="heading">about us <span>why choose us</span></h2>
 
         <div class="row">
             <div class="image">
-                <img src="image/about-img.png" alt="">
+                <img src="image/about-img.png" alt="Barista preparing coffee at the cafe" loading="lazy">
             </div>
 
             <div class="content">
@@ -74,15 +78,15 @@
                 <a href="#" class="btn">read more</a>
                 <div class="icons-container">
                     <div class="icons">
-                        <img src="image/about-icon-1.png" alt="">
+                        <img src="image/about-icon-1.png" alt="Quality coffee icon" loading="lazy">
                         <h3>quality coffee</h3>
                     </div>
                     <div class="icons">
-                        <img src="image/about-icon-2.png" alt="">
+                        <img src="image/about-icon-2.png" alt="Branches icon" loading="lazy">
                         <h3>our branches</h3>
                     </div>
                     <div class="icons">
-                        <img src="image/about-icon-3.png" alt="">
+                        <img src="image/about-icon-3.png" alt="Free delivery icon" loading="lazy">
                         <h3>free delivery</h3>
                     </div>
                 </div>
@@ -92,11 +96,11 @@
 
     <!-- MENU -->
     <section class="menu" id="menu">
-        <h1 class="heading">our menu <span>popular menu</span></h1>
+        <h2 class="heading">our menu <span>popular menu</span></h2>
 
         <div class="box-container">
             <a href="#" class="box">
-                <img src="image/menu-1.png" alt="">
+                <img src="image/menu-1.png" alt="Special coffee menu item 1" loading="lazy">
                 <div class="content">
                     <h3>our special coffee</h3>
                     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
@@ -105,7 +109,7 @@
             </a>
 
             <a href="#" class="box">
-                <img src="image/menu-2.png" alt="">
+                <img src="image/menu-2.png" alt="Special coffee menu item 2" loading="lazy">
                 <div class="content">
                     <h3>our special coffee</h3>
                     <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel, fugit.</p>
@@ -114,7 +118,7 @@
             </a>
 
             <a href="#" class="box">
-                <img src="image/menu-3.png" alt="">
+                <img src="image/menu-3.png" alt="Special coffee menu item 3" loading="lazy">
                 <div class="content">
                     <h3>our special coffee</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, recusandae.</p>
@@ -123,7 +127,7 @@
             </a>
 
             <a href="#" class="box">
-                <img src="image/menu-4.png" alt="">
+                <img src="image/menu-4.png" alt="Special coffee menu item 4" loading="lazy">
                 <div class="content">
                     <h3>our special coffee</h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Esse, quas.</p>
@@ -132,7 +136,7 @@
             </a>
 
             <a href="#" class="box">
-                <img src="image/menu-5.png" alt="">
+                <img src="image/menu-5.png" alt="Special coffee menu item 5" loading="lazy">
                 <div class="content">
                     <h3>our special coffee</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia, vitae.</p>
@@ -141,7 +145,7 @@
             </a>
 
             <a href="#" class="box">
-                <img src="image/menu-6.png" alt="">
+                <img src="image/menu-6.png" alt="Special coffee menu item 6" loading="lazy">
                 <div class="content">
                     <h3>our special coffee</h3>
                     <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Unde, expedita!</p>
@@ -153,14 +157,14 @@
 
     <!-- REVIEW -->
     <section class="review" id="review">
-        <h1 class="heading">reviews <span>what people says</span></h1>
+        <h2 class="heading">reviews <span>what people says</span></h2>
 
         <div class="swiper review-slider">
             <div class="swiper-wrapper">
                 <div class="swiper-slide box">
                     <i class="fas fa-quote-left"></i>
                     <i class="fas fa-quote-right"></i>
-                    <img src="image/pic-1.png" alt="">
+                    <img src="image/pic-1.png" alt="Photo of client John Deo" loading="lazy">
                     <div class="stars">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -177,7 +181,7 @@
                 <div class="swiper-slide box">
                     <i class="fas fa-quote-left"></i>
                     <i class="fas fa-quote-right"></i>
-                    <img src="image/pic-2.png" alt="">
+                    <img src="image/pic-2.png" alt="Photo of client John Deo" loading="lazy">
                     <div class="stars">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -194,7 +198,7 @@
                 <div class="swiper-slide box">
                     <i class="fas fa-quote-left"></i>
                     <i class="fas fa-quote-right"></i>
-                    <img src="image/pic-3.png" alt="">
+                    <img src="image/pic-3.png" alt="Photo of client John Deo" loading="lazy">
                     <div class="stars">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -211,7 +215,7 @@
                 <div class="swiper-slide box">
                     <i class="fas fa-quote-left"></i>
                     <i class="fas fa-quote-right"></i>
-                    <img src="image/pic-4.png" alt="">
+                    <img src="image/pic-4.png" alt="Photo of client John Deo" loading="lazy">
                     <div class="stars">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -231,13 +235,17 @@
 
     <!-- BOOK -->
     <section class="book" id="book">
-        <h1 class="heading">booking <span>reserve a table</span></h1>
+        <h2 class="heading">booking <span>reserve a table</span></h2>
 
         <form action="">
-            <input type="text" placeholder="Name" class="box">
-            <input type="email" placeholder="Email" class="box">
-            <input type="number" placeholder="Number" class="box">
-            <textarea name="" placeholder="Message" class="box" id="" cols="30" rows="10"></textarea>
+            <label for="name" class="sr-only">Name</label>
+            <input id="name" name="name" type="text" placeholder="Name" class="box" required minlength="2" autocomplete="name">
+            <label for="email" class="sr-only">Email</label>
+            <input id="email" name="email" type="email" placeholder="Email" class="box" required autocomplete="email">
+            <label for="phone" class="sr-only">Phone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="Phone number" class="box" required autocomplete="tel">
+            <label for="message" class="sr-only">Message</label>
+            <textarea name="message" placeholder="Message" class="box" id="message" cols="30" rows="10" required minlength="10"></textarea>
             <input type="submit" value="send message" class="btn">
         </form>
     </section>
@@ -268,27 +276,27 @@
                 <a href="#"><i class="fas fa-phone"></i> +123-456-7890</a>
                 <a href="#"><i class="fas fa-phone"></i> +111-222-3333</a>
                 <a href="#"><i class="fas fa-envelope"></i> coffee@gmail.com</a>
-                <a href="#"><i class="fas fa-envelope"></i> Perú, Lima</a>
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Kolkata, India</a>
             </div>
 
             <div class="box">
-                <h3>contact info</h3>
+                <h3>follow us</h3>
                 <a href="#"><i class="fab fa-facebook-f"></i> facebook</a>
                 <a href="#"><i class="fab fa-twitter"></i> twitter</a>
                 <a href="#"><i class="fab fa-instagram"></i> instagram</a>
                 <a href="#"><i class="fab fa-linkedin"></i> linkedin</a>
-                <a href="#"><i class="fab fa-twitter"></i> twitter</a>
+                <a href="#"><i class="fab fa-youtube"></i> youtube</a>
             </div>
         </div>
 
-        <div class="credit">created by <span>mr. web designer</span> | all rights reserved</div>
+        <div class="credit">created by <span>mr. md motahar</span> | all rights reserved</div>
     </section>
 
     <!-- SWIPER -->
     <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
 
     <!-- Custom JS File Link  -->
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 
 </body>
 
